@@ -1,0 +1,6 @@
+{
+  "name": "Audira",
+  "description": "A clean, fast Android music app built with Flutter for discovering songs, following synced lyrics, and listening offline. Built by Samer Nassib.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
